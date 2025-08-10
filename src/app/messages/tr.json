@@ -1,0 +1,51 @@
+{
+  "common": {
+    "hotelSystem": "Otel Sistemi",
+    "regions": "Bölgeler",
+    "homepage": "Ana Sayfa",
+    "hotels": "Oteller",
+    "comments": "Yorumlar",
+    "booking": "Rezervasyon",
+    "search": "Ara",
+    "filter": "Filtrele",
+    "sort": "Sırala"
+  },
+  "regions": {
+    "title": "Bölgeler",
+    "istanbul": "İstanbul",
+    "ankara": "Ankara",
+    "izmir": "İzmir",
+    "antalya": "Antalya",
+    "bursa": "Bursa",
+    "viewHotels": "Otelleri Görüntüle"
+  },
+  "hotels": {
+    "title": "Oteller",
+    "rating": "Puan",
+    "price": "Fiyat",
+    "amenities": "Özellikler",
+    "address": "Adres",
+    "phone": "Telefon",
+    "viewDetails": "Detayları Görüntüle",
+    "bookNow": "Rezervasyon Yap"
+  },
+  "booking": {
+    "title": "Rezervasyon",
+    "checkIn": "Giriş Tarihi",
+    "checkOut": "Çıkış Tarihi",
+    "guests": "Kişi Sayısı",
+    "roomType": "Oda Tipi",
+    "totalPrice": "Toplam Fiyat",
+    "confirm": "Onayla"
+  },
+  "comments": {
+    "title": "Yorumlar",
+    "addComment": "Yorum Ekle",
+    "name": "Ad Soyad",
+    "rating": "Puan",
+    "comment": "Yorumunuz",
+    "submit": "Gönder",
+    "helpful": "Faydalı",
+    "reply": "Yanıtla"
+  }
+} 

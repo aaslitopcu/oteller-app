@@ -1,0 +1,51 @@
+{
+  "common": {
+    "hotelSystem": "Hotel System",
+    "regions": "Regions",
+    "homepage": "Homepage",
+    "hotels": "Hotels",
+    "comments": "Comments",
+    "booking": "Booking",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort"
+  },
+  "regions": {
+    "title": "Regions",
+    "istanbul": "Istanbul",
+    "ankara": "Ankara",
+    "izmir": "Izmir",
+    "antalya": "Antalya",
+    "bursa": "Bursa",
+    "viewHotels": "View Hotels"
+  },
+  "hotels": {
+    "title": "Hotels",
+    "rating": "Rating",
+    "price": "Price",
+    "amenities": "Amenities",
+    "address": "Address",
+    "phone": "Phone",
+    "viewDetails": "View Details",
+    "bookNow": "Book Now"
+  },
+  "booking": {
+    "title": "Booking",
+    "checkIn": "Check-in Date",
+    "checkOut": "Check-out Date",
+    "guests": "Number of Guests",
+    "roomType": "Room Type",
+    "totalPrice": "Total Price",
+    "confirm": "Confirm"
+  },
+  "comments": {
+    "title": "Comments",
+    "addComment": "Add Comment",
+    "name": "Full Name",
+    "rating": "Rating",
+    "comment": "Your Comment",
+    "submit": "Submit",
+    "helpful": "Helpful",
+    "reply": "Reply"
+  }
+} 

@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "./components/Header";
+import { NextIntlClientProvider } from 'next-intl';
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,12 +25,36 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Simple messages object for now
+  const messages = {
+    common: {
+      hotelSystem: "Otel Sistemi",
+      regions: "Bölgeler",
+      homepage: "Ana Sayfa",
+      hotels: "Oteller"
+    },
+    regions: {
+      title: "Bölgeler",
+      istanbul: "İstanbul",
+      ankara: "Ankara",
+      izmir: "İzmir",
+      antalya: "Antalya",
+      bursa: "Bursa",
+      viewHotels: "Otelleri Görüntüle"
+    }
+  };
+  
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <NextIntlClientProvider messages={messages}>
+          <Header />
+          <main className="container min-h-screen"> 
+            {children}
+          </main>
+        </NextIntlClientProvider>
       </body>
     </html>
   );
